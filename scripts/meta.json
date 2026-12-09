@@ -1,0 +1,940 @@
+{
+ "2307.06945": {
+  "paperId": "60b0476a97c00e355df28ba35422764a7fbe88e8",
+  "externalIds": {
+   "DBLP": "conf/iclr/00010WWCW24",
+   "ArXiv": "2307.06945",
+   "DOI": "10.48550/arXiv.2307.06945",
+   "CorpusId": 259847425
+  },
+  "publicationVenue": {
+   "id": "939c6e1d-0d17-4d6e-8a82-66d960df0e40",
+   "name": "International Conference on Learning Representations",
+   "type": "conference",
+   "alternate_names": [
+    "Int Conf Learn Represent",
+    "ICLR"
+   ],
+   "url": "https://iclr.cc/"
+  },
+  "title": "In-context Autoencoder for Context Compression in a Large Language Model",
+  "venue": "International Conference on Learning Representations",
+  "year": 2023,
+  "citationCount": 264,
+  "influentialCitationCount": 33,
+  "authors": [
+   {
+    "authorId": "50251691",
+    "name": "Tao Ge"
+   },
+   {
+    "authorId": "2193276881",
+    "name": "Jing Hu"
+   },
+   {
+    "authorId": "2253449457",
+    "name": "Lei Wang"
+   },
+   {
+    "authorId": "2193104542",
+    "name": "Xun Wang"
+   },
+   {
+    "authorId": "2111638099",
+    "name": "Si-Qing Chen"
+   },
+   {
+    "authorId": "49807919",
+    "name": "Furu Wei"
+   }
+  ]
+ },
+ "2310.05736": {
+  "_error": "HTTP Error 429: "
+ },
+ "2403.12968": {
+  "_error": "HTTP Error 429: "
+ },
+ "2404.07190": {
+  "paperId": "073b478524457f39a9ef4765f702054f87c6b30d",
+  "externalIds": {
+   "ArXiv": "2404.07190",
+   "DOI": "10.1016/j.aim.2025.110228",
+   "CorpusId": 269033035
+  },
+  "publicationVenue": {
+   "id": "db76f8f3-0dad-459d-b86e-f70f99d0e4bf",
+   "name": "Advances in Mathematics",
+   "type": "journal",
+   "alternate_names": [
+    "Adv Math"
+   ],
+   "issn": "0001-8708",
+   "url": "http://www.elsevier.com/wps/find/journaldescription.cws_home/622779/description#description",
+   "alternate_urls": [
+    "http://www.sciencedirect.com/science/journal/00018708",
+    "https://www.journals.elsevier.com/advances-in-mathematics/",
+    "http://www.idealibrary.com/links/toc/aima"
+   ]
+  },
+  "title": "Edge-disjoint cycles with the same vertex set",
+  "venue": "Advances in Mathematics",
+  "year": 2024,
+  "citationCount": 13,
+  "influentialCitationCount": 1,
+  "authors": [
+   {
+    "authorId": "102797883",
+    "name": "Debsoumya Chakraborti"
+   },
+   {
+    "authorId": "88740266",
+    "name": "Oliver Janzer"
+   },
+   {
+    "authorId": "2029945",
+    "name": "Abhishek Methuku"
+   },
+   {
+    "authorId": "2283763589",
+    "name": "Richard Montgomery"
+   }
+  ]
+ },
+ "2310.08560": {
+  "_error": "HTTP Error 429: "
+ },
+ "2504.19413": {
+  "_error": "HTTP Error 429: "
+ },
+ "2310.07240": {
+  "_error": "HTTP Error 429: "
+ },
+ "2608.24358": {
+  "_error": "HTTP Error 429: "
+ },
+ "2603.03111": {
+  "paperId": "09a3c04af3b13ed2317f3877f3edb9a8386469f8",
+  "externalIds": {
+   "ArXiv": "2603.03111",
+   "DBLP": "journals/corr/abs-2603-03111",
+   "DOI": "10.48550/arXiv.2603.03111",
+   "CorpusId": 286229336
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "Evaluating Performance Drift from Model Switching in Multi-Turn LLM Systems",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "citationCount": 8,
+  "influentialCitationCount": 0,
+  "authors": [
+   {
+    "authorId": "119559349",
+    "name": "Raad Khraishi"
+   },
+   {
+    "authorId": "2272825107",
+    "name": "Iman Zafar"
+   },
+   {
+    "authorId": "2552811073",
+    "name": "Katie Myles"
+   },
+   {
+    "authorId": "2539208385",
+    "name": "Greig A. Cowan"
+   }
+  ]
+ },
+ "2512.01420": {
+  "_error": "HTTP Error 429: "
+ },
+ "2505.06120": {
+  "_error": "HTTP Error 429: "
+ },
+ "2605.06353": {
+  "paperId": "7f473499009bd285d39012b640727cbcd2f5fb34",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2605-06353",
+   "ArXiv": "2605.06353",
+   "DOI": "10.48550/arXiv.2605.06353",
+   "CorpusId": 288014455
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "SEQUOR: A Multi-Turn Benchmark for Realistic Constraint Following",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "citationCount": 9,
+  "influentialCitationCount": 0,
+  "authors": [
+   {
+    "authorId": "2346984302",
+    "name": "Beatriz Canaverde"
+   },
+   {
+    "authorId": "2184781142",
+    "name": "Duarte M. Alves"
+   },
+   {
+    "authorId": "2094983239",
+    "name": "José Pombal"
+   },
+   {
+    "authorId": "2304662809",
+    "name": "Giuseppe Attanasio"
+   },
+   {
+    "authorId": "2331707556",
+    "name": "André F. T. Martins"
+   }
+  ]
+ },
+ "2610.01415": {
+  "_error": "HTTP Error 429: "
+ },
+ "2510.12264": {
+  "paperId": "c677c62c1084ad3d2ded0a9a70d8eb28e5315733",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2510-12264",
+   "ArXiv": "2510.12264",
+   "DOI": "10.48550/arXiv.2510.12264",
+   "CorpusId": 282064793
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "T3: Reducing Belief Deviation in Reinforcement Learning for Active Reasoning",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 5,
+  "influentialCitationCount": 0,
+  "authors": [
+   {
+    "authorId": "2258556551",
+    "name": "De-Yu Zou"
+   },
+   {
+    "authorId": "2108962670",
+    "name": "Yongqiang Chen"
+   },
+   {
+    "authorId": "2337584074",
+    "name": "Jian-Xiang Wang"
+   },
+   {
+    "authorId": "2257353216",
+    "name": "Hao-Chen Yang"
+   },
+   {
+    "authorId": "2112144150",
+    "name": "Mufei Li"
+   },
+   {
+    "authorId": "2257380794",
+    "name": "James Cheng"
+   },
+   {
+    "authorId": "2328306177",
+    "name": "Pan Li"
+   },
+   {
+    "authorId": "2409056023",
+    "name": "Yu-Ning Gong"
+   }
+  ]
+ },
+ "2603.12109": {
+  "paperId": "b29131524e78b4938ccb10fb78e6faa36e29264e",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2603-12109",
+   "ArXiv": "2603.12109",
+   "DOI": "10.48550/arXiv.2603.12109",
+   "CorpusId": 286493296
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "On Information Self-Locking in Reinforcement Learning for Active Reasoning of LLM agents",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "citationCount": 10,
+  "influentialCitationCount": 0,
+  "authors": [
+   {
+    "authorId": "2258556551",
+    "name": "De-Yu Zou"
+   },
+   {
+    "authorId": "2108962670",
+    "name": "Yongqiang Chen"
+   },
+   {
+    "authorId": "2345696555",
+    "name": "Fan Feng"
+   },
+   {
+    "authorId": "2112144150",
+    "name": "Mufei Li"
+   },
+   {
+    "authorId": "2328306177",
+    "name": "Pan Li"
+   },
+   {
+    "authorId": "2153469844",
+    "name": "Yunchi Gong"
+   },
+   {
+    "authorId": "2257380794",
+    "name": "James Cheng"
+   }
+  ]
+ },
+ "2609.00455": {
+  "paperId": "430d5377da17a9a013693f925e3e4f13cb755afc",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2609-00455",
+   "ArXiv": "2609.00455",
+   "DOI": "10.48550/arXiv.2609.00455",
+   "CorpusId": 291544041
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "Towards a Belief-Based World Model for LLM Agents",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "citationCount": 3,
+  "influentialCitationCount": 0,
+  "authors": [
+   {
+    "authorId": "2244136529",
+    "name": "Shubham Kumar"
+   },
+   {
+    "authorId": "2317150883",
+    "name": "Harshit Kumar"
+   },
+   {
+    "authorId": "2317333712",
+    "name": "Narendra Ahuja"
+   },
+   {
+    "authorId": "2372261904",
+    "name": "Saurabh Jha"
+   }
+  ]
+ },
+ "2512.24461": {
+  "paperId": "69ef943eac31054845796e8bc905154c8cdde7fc",
+  "externalIds": {
+   "ArXiv": "2512.24461",
+   "DBLP": "journals/corr/abs-2512-24461",
+   "DOI": "10.48550/arXiv.2512.24461",
+   "CorpusId": 284350687
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "Align While Search: Belief-Guided Exploratory Inference for World-Grounded Embodied Agents",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "citationCount": 1,
+  "influentialCitationCount": 0,
+  "authors": [
+   {
+    "authorId": "35715843",
+    "name": "Seohui Bae"
+   },
+   {
+    "authorId": "2232033963",
+    "name": "Jeonghye Kim"
+   },
+   {
+    "authorId": "2362596725",
+    "name": "Youngchul Sung"
+   },
+   {
+    "authorId": "2267336896",
+    "name": "Woohyung Lim"
+   }
+  ]
+ },
+ "2605.13050": {
+  "_error": "HTTP Error 429: "
+ },
+ "2306.14048": {
+  "paperId": "e586a4591ba0303b769f2c07cbddaf1899cb72e4",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2306-14048",
+   "ArXiv": "2306.14048",
+   "DOI": "10.48550/arXiv.2306.14048",
+   "CorpusId": 259263947
+  },
+  "publicationVenue": {
+   "id": "d9720b90-d60b-48bc-9df8-87a30b9a60dd",
+   "name": "Neural Information Processing Systems",
+   "type": "conference",
+   "alternate_names": [
+    "Neural Inf Process Syst",
+    "NeurIPS",
+    "NIPS"
+   ],
+   "url": "http://neurips.cc/"
+  },
+  "title": "H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models",
+  "venue": "Neural Information Processing Systems",
+  "year": 2023,
+  "citationCount": 1219,
+  "influentialCitationCount": 131,
+  "authors": [
+   {
+    "authorId": "2109338656",
+    "name": "Zhenyu (Allen) Zhang"
+   },
+   {
+    "authorId": "2209360681",
+    "name": "Ying Sheng"
+   },
+   {
+    "authorId": "2190694474",
+    "name": "Tianyi Zhou"
+   },
+   {
+    "authorId": "2034263179",
+    "name": "Tian-Long Chen"
+   },
+   {
+    "authorId": "2149970173",
+    "name": "Lian-Min Zheng"
+   },
+   {
+    "authorId": "2209882676",
+    "name": "Rui-Si Cai"
+   },
+   {
+    "authorId": "2214956470",
+    "name": "Zhao Song"
+   },
+   {
+    "authorId": "1932187449",
+    "name": "Yuan-Dong Tian"
+   },
+   {
+    "authorId": "1803218",
+    "name": "Christopher Ré"
+   },
+   {
+    "authorId": "2052981589",
+    "name": "Clark W. Barrett"
+   },
+   {
+    "authorId": "2108404505",
+    "name": "Zhang-Yang Wang"
+   },
+   {
+    "authorId": "4319427",
+    "name": "Beidi Chen"
+   }
+  ]
+ },
+ "2404.14469": {
+  "_error": "HTTP Error 429: "
+ },
+ "2309.17453": {
+  "_error": "HTTP Error 429: "
+ },
+ "2406.02069": {
+  "paperId": "812356c723c082f88fb722531beaf45e344ffa1e",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2406-02069",
+   "ArXiv": "2406.02069",
+   "DOI": "10.48550/arXiv.2406.02069",
+   "CorpusId": 270226243
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "PyramidKV: Dynamic KV Cache Compression based on Pyramidal Information Funneling",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 564,
+  "influentialCitationCount": 105,
+  "authors": [
+   {
+    "authorId": "2117632647",
+    "name": "Ze-Fan Cai"
+   },
+   {
+    "authorId": "2254048253",
+    "name": "Yi-Chi Zhang"
+   },
+   {
+    "authorId": "2186406832",
+    "name": "Bo-Fei Gao"
+   },
+   {
+    "authorId": "2223889915",
+    "name": "Yuliang Liu"
+   },
+   {
+    "authorId": "2254792825",
+    "name": "Tianyu Liu"
+   },
+   {
+    "authorId": "2304717248",
+    "name": "Ke-Ming Lu"
+   },
+   {
+    "authorId": "2304575613",
+    "name": "Wayne Xiong"
+   },
+   {
+    "authorId": "2304744591",
+    "name": "Yue Dong"
+   },
+   {
+    "authorId": "2261083637",
+    "name": "Bao-Bao Chang"
+   },
+   {
+    "authorId": "2304750113",
+    "name": "Jun-Jie Hu"
+   },
+   {
+    "authorId": "49617120",
+    "name": "Wen Xiao"
+   }
+  ]
+ },
+ "2406.10774": {
+  "paperId": "1c7db9fb18246787fbe3de6e0eaa370ae749e795",
+  "externalIds": {
+   "DBLP": "conf/icml/TangZZXKH24",
+   "ArXiv": "2406.10774",
+   "DOI": "10.48550/arXiv.2406.10774",
+   "CorpusId": 270559146
+  },
+  "publicationVenue": {
+   "id": "fc0a208c-acb7-47dc-a0d4-af8190e21d29",
+   "name": "International Conference on Machine Learning",
+   "type": "conference",
+   "alternate_names": [
+    "ICML",
+    "Int Conf Mach Learn"
+   ],
+   "url": "https://icml.cc/"
+  },
+  "title": "Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference",
+  "venue": "International Conference on Machine Learning",
+  "year": 2024,
+  "citationCount": 722,
+  "influentialCitationCount": 157,
+  "authors": [
+   {
+    "authorId": "2214687479",
+    "name": "Jiaming Tang"
+   },
+   {
+    "authorId": "2263892209",
+    "name": "Yi-Long Zhao"
+   },
+   {
+    "authorId": "2283850199",
+    "name": "Kan Zhu"
+   },
+   {
+    "authorId": "2046958974",
+    "name": "Guang-Xuan Xiao"
+   },
+   {
+    "authorId": "3178312",
+    "name": "Baris Kasikci"
+   },
+   {
+    "authorId": "2249530374",
+    "name": "Song Han"
+   }
+  ]
+ },
+ "2505.23416": {
+  "_error": "HTTP Error 429: "
+ },
+ "2510.03215": {
+  "_error": "HTTP Error 429: "
+ },
+ "2607.28979": {
+  "_error": "HTTP Error 429: "
+ },
+ "2610.32871": {
+  "_error": "HTTP Error 429: "
+ },
+ "2310.04408": {
+  "_error": "HTTP Error 429: "
+ },
+ "2310.06201": {
+  "paperId": "b12541867632737e826b7b01c7fbe1c4222d8655",
+  "externalIds": {
+   "DBLP": "conf/emnlp/0001DGL23",
+   "ArXiv": "2310.06201",
+   "DOI": "10.48550/arXiv.2310.06201",
+   "CorpusId": 263830231
+  },
+  "publicationVenue": {
+   "id": "41bf9ed3-85b3-4c90-b015-150e31690253",
+   "name": "Conference on Empirical Methods in Natural Language Processing",
+   "type": "conference",
+   "alternate_names": [
+    "Empir Method Nat Lang Process",
+    "Empirical Methods in Natural Language Processing",
+    "Conf Empir Method Nat Lang Process",
+    "EMNLP"
+   ],
+   "url": "https://www.aclweb.org/portal/emnlp"
+  },
+  "title": "Compressing Context to Enhance Inference Efficiency of Large Language Models",
+  "venue": "Conference on Empirical Methods in Natural Language Processing",
+  "year": 2023,
+  "citationCount": 295,
+  "influentialCitationCount": 18,
+  "authors": [
+   {
+    "authorId": "1527099159",
+    "name": "Yucheng Li"
+   },
+   {
+    "authorId": "2355329116",
+    "name": "Bo Dong"
+   },
+   {
+    "authorId": "2244126309",
+    "name": "Cheng-Hua Lin"
+   },
+   {
+    "authorId": "2256992961",
+    "name": "Frank Guerin"
+   }
+  ]
+ },
+ "2304.08467": {
+  "_error": "HTTP Error 429: "
+ },
+ "2305.14788": {
+  "_error": "HTTP Error 429: "
+ },
+ "2406.18665": {
+  "paperId": "9b3239cff17327960804098e33e1ca903e7b9e85",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2406-18665",
+   "ArXiv": "2406.18665",
+   "DOI": "10.48550/arXiv.2406.18665",
+   "CorpusId": 270764307
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "RouteLLM: Learning to Route LLMs with Preference Data",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 1108,
+  "influentialCitationCount": 132,
+  "authors": [
+   {
+    "authorId": "2199840167",
+    "name": "Isaac Ong"
+   },
+   {
+    "authorId": "2634674",
+    "name": "Amjad Almahairi"
+   },
+   {
+    "authorId": "2308466924",
+    "name": "Vincent Wu"
+   },
+   {
+    "authorId": "2537924",
+    "name": "Wei-Lin Chiang"
+   },
+   {
+    "authorId": "2251528079",
+    "name": "Tian-Hao Wu"
+   },
+   {
+    "authorId": "2254681613",
+    "name": "Joseph E. Gonzalez"
+   },
+   {
+    "authorId": "147502333",
+    "name": "M. Kadous"
+   },
+   {
+    "authorId": "2326149473",
+    "name": "I. Stoica"
+   }
+  ]
+ },
+ "2305.05176": {
+  "_error": "HTTP Error 429: "
+ },
+ "2403.12031": {
+  "paperId": "a2ca6f085007d0dceafbc09c2df24e70e771eac5",
+  "externalIds": {
+   "ArXiv": "2403.12031",
+   "DBLP": "journals/corr/abs-2403-12031",
+   "DOI": "10.48550/arXiv.2403.12031",
+   "CorpusId": 268532126
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "RouterBench: A Benchmark for Multi-LLM Routing System",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 341,
+  "influentialCitationCount": 57,
+  "authors": [
+   {
+    "authorId": "2483539513",
+    "name": "Q. Hu"
+   },
+   {
+    "authorId": "52376075",
+    "name": "Jacob Bieker"
+   },
+   {
+    "authorId": "2292217065",
+    "name": "Xiu-Yu Li"
+   },
+   {
+    "authorId": "2257348478",
+    "name": "Nan Jiang"
+   },
+   {
+    "authorId": "2302997422",
+    "name": "Benjamin Keigwin"
+   },
+   {
+    "authorId": "2550819073",
+    "name": "Gaurav Ranganath"
+   },
+   {
+    "authorId": "1732330",
+    "name": "K. Keutzer"
+   },
+   {
+    "authorId": "2364747894",
+    "name": "S. Upadhyay"
+   }
+  ]
+ },
+ "2404.14618": {
+  "_error": "HTTP Error 429: "
+ },
+ "2406.04692": {
+  "_error": "HTTP Error 429: "
+ },
+ "2304.03442": {
+  "_error": "HTTP Error 429: "
+ },
+ "2303.11366": {
+  "paperId": "0671fd553dd670a4e820553a974bc48040ba0819",
+  "externalIds": {
+   "DBLP": "conf/nips/ShinnCGNY23",
+   "ArXiv": "2303.11366",
+   "DOI": "10.52202/075280-0377",
+   "CorpusId": 258833055
+  },
+  "publicationVenue": {
+   "id": "d9720b90-d60b-48bc-9df8-87a30b9a60dd",
+   "name": "Neural Information Processing Systems",
+   "type": "conference",
+   "alternate_names": [
+    "Neural Inf Process Syst",
+    "NeurIPS",
+    "NIPS"
+   ],
+   "url": "http://neurips.cc/"
+  },
+  "title": "Reflexion: language agents with verbal reinforcement learning",
+  "venue": "Neural Information Processing Systems",
+  "year": 2023,
+  "citationCount": 7351,
+  "influentialCitationCount": 494,
+  "authors": [
+   {
+    "authorId": "2212367248",
+    "name": "Noah Shinn"
+   },
+   {
+    "authorId": "2197063831",
+    "name": "Federico Cassano"
+   },
+   {
+    "authorId": "2249758594",
+    "name": "Edward M. Berman"
+   },
+   {
+    "authorId": "2162047785",
+    "name": "A. Gopinath"
+   },
+   {
+    "authorId": "144958935",
+    "name": "Karthik Narasimhan"
+   },
+   {
+    "authorId": "47188964",
+    "name": "Shunyu Yao"
+   }
+  ]
+ },
+ "2405.14831": {
+  "_error": "HTTP Error 429: "
+ },
+ "2410.10813": {
+  "_error": "HTTP Error 429: "
+ },
+ "2308.10144": {
+  "_error": "HTTP Error 429: "
+ },
+ "2305.16291": {
+  "_error": "HTTP Error 429: "
+ },
+ "2001.07203": {
+  "_error": "HTTP Error 429: "
+ },
+ "2002.12636": {
+  "_error": "HTTP Error 429: "
+ },
+ "2006.04176": {
+  "_error": "HTTP Error 429: "
+ },
+ "2004.08128": {
+  "_error": "HTTP Error 429: "
+ },
+ "2201.03904": {
+  "_error": "HTTP Error 429: "
+ },
+ "2407.20292": {
+  "paperId": "72cc98148b7c0092ce4babcb03d3c021753935bc",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2407-20292",
+   "ArXiv": "2407.20292",
+   "DOI": "10.48550/arXiv.2407.20292",
+   "CorpusId": 271544209
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "From pixels to planning: scale-free active inference",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "citationCount": 33,
+  "influentialCitationCount": 2,
+  "authors": [
+   {
+    "authorId": "2256690572",
+    "name": "K. Friston"
+   },
+   {
+    "authorId": "2075155698",
+    "name": "Conor Heins"
+   },
+   {
+    "authorId": "2413244",
+    "name": "Tim Verbelen"
+   },
+   {
+    "authorId": "1490483890",
+    "name": "Lancelot Da Costa"
+   },
+   {
+    "authorId": "148237421",
+    "name": "Tommaso Salvatori"
+   },
+   {
+    "authorId": "2267240546",
+    "name": "Dimitrije Markovic"
+   },
+   {
+    "authorId": "1391776846",
+    "name": "Alexander Tschantz"
+   },
+   {
+    "authorId": "147510233",
+    "name": "Magnus T. Koudahl"
+   },
+   {
+    "authorId": "40555190",
+    "name": "C. Buckley"
+   },
+   {
+    "authorId": "47363526",
+    "name": "Thomas Parr"
+   }
+  ]
+ }
+}

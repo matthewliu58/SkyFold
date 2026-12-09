@@ -1,0 +1,163 @@
+{
+  "_about": "第 14 组（结构化长期记忆 / 认知地图）抓取台账。核验方式：arXiv 标题核验 + OpenAlex DOI 核验；引用量口径与 README 一致（OpenAlex，2026-12）。",
+  "_generated": "2026-12-09",
+  "verified_pdf": [
+    {
+      "id": 66,
+      "file": "14-graph-memory-theory/GraphRAG_LocalToGlobal_2024.pdf",
+      "short": "GraphRAG",
+      "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+      "arxiv": "2404.16130",
+      "venue": "arXiv 2024",
+      "citations": 3938,
+      "pages": 26
+    },
+    {
+      "id": 67,
+      "file": "14-graph-memory-theory/AMEM_Zettelkasten_NeurIPS2025.pdf",
+      "short": "A-MEM",
+      "title": "A-Mem: Agentic Memory for LLM Agents",
+      "arxiv": "2502.12110",
+      "venue": "NeurIPS 2025",
+      "citations": 1840,
+      "pages": 28
+    },
+    {
+      "id": 68,
+      "file": "14-graph-memory-theory/LightRAG_DualLevelRetrieval_2024.pdf",
+      "short": "LightRAG",
+      "title": "LightRAG: Simple and Fast Retrieval-Augmented Generation",
+      "arxiv": "2410.05779",
+      "venue": "EMNLP 2025 Findings",
+      "citations": 1242,
+      "pages": 16
+    },
+    {
+      "id": 69,
+      "file": "14-graph-memory-theory/RAPTOR_TreeOrganized_ICLR2024.pdf",
+      "short": "RAPTOR",
+      "title": "RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval",
+      "arxiv": "2401.18059",
+      "venue": "ICLR 2024",
+      "citations": 1045,
+      "pages": 23
+    },
+    {
+      "id": 70,
+      "file": "14-graph-memory-theory/Zep_TemporalKGMemory_2025.pdf",
+      "short": "Zep",
+      "title": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory",
+      "arxiv": "2501.13956",
+      "venue": "arXiv 2025",
+      "citations": 715,
+      "pages": 12
+    },
+    {
+      "id": 71,
+      "file": "14-graph-memory-theory/HippoRAG2_ICML2025.pdf",
+      "short": "HippoRAG 2",
+      "title": "From RAG to Memory: Non-Parametric Continual Learning for Large Language Models",
+      "arxiv": "2502.14802",
+      "venue": "ICML 2025",
+      "citations": 600,
+      "pages": 19
+    },
+    {
+      "id": 72,
+      "file": "14-graph-memory-theory/GraphRAG_Survey_2025.pdf",
+      "short": "GraphRAG Survey",
+      "title": "Retrieval-Augmented Generation with Graphs (GraphRAG)",
+      "arxiv": "2501.00309",
+      "venue": "arXiv 2025",
+      "citations": 552,
+      "pages": 88
+    },
+    {
+      "id": 73,
+      "file": "14-graph-memory-theory/StructRAG_HybridStructure_ICLR2025.pdf",
+      "short": "StructRAG",
+      "title": "StructRAG: Boosting Knowledge Intensive Reasoning of LLMs via Inference-time Hybrid Information Structurization",
+      "arxiv": "2410.08815",
+      "venue": "ICLR 2025",
+      "citations": 129,
+      "pages": 18,
+      "note": "曾误记 2410.08847（无关论文），已按标题核验更正"
+    },
+    {
+      "id": 74,
+      "file": "14-graph-memory-theory/Constantinescu_GridlikeCode_Science2016.pdf",
+      "short": "Constantinescu 2016",
+      "title": "Organizing conceptual knowledge in humans with a gridlike code",
+      "doi": "10.1126/science.aaf0941",
+      "venue": "Science 2016",
+      "citations": 1086,
+      "pages": 45
+    },
+    {
+      "id": 75,
+      "file": "14-graph-memory-theory/Friston_GraphicalBrain_NetNeuro2017.pdf",
+      "short": "Friston / Parr 2017",
+      "title": "The graphical brain: Belief propagation and active inference",
+      "doi": "10.1162/NETN_a_00018",
+      "venue": "Network Neuroscience 2017",
+      "citations": 493,
+      "pages": 34,
+      "note": "第一作者为 Friston（Friston, Parr, de Vries），非 Parr；文件已改名"
+    },
+    {
+      "id": 76,
+      "file": "14-graph-memory-theory/Garvert_AbstractRelationalMap_eLife2017.pdf",
+      "short": "Garvert 2017",
+      "title": "A map of abstract relational knowledge in the human hippocampal-entorhinal cortex",
+      "doi": "10.7554/eLife.17086",
+      "venue": "eLife 2017",
+      "citations": 438,
+      "pages": 20
+    },
+    {
+      "id": 77,
+      "file": "14-graph-memory-theory/George_CloneStructuredGraph_NatCommun2021.pdf",
+      "short": "George 2021",
+      "title": "Clone-structured graph representations enable flexible learning and vicarious evaluation of cognitive maps",
+      "doi": "10.1038/s41467-021-22559-5",
+      "venue": "Nature Communications 2021",
+      "citations": 270,
+      "pages": 17,
+      "note": "候选 DOI 10.1038/s41467-021-22558-6 经 OpenAlex 核验为无关论文，已排除"
+    }
+  ],
+  "doi_only": [
+    {
+      "short": "Whittington 2020",
+      "title": "The Tolman-Eichenbaum Machine: Unifying Space and Relational Memory through Generalization in the Hippocampal Formation",
+      "doi": "10.1016/j.cell.2020.10.024",
+      "venue": "Cell 2020",
+      "citations": 851,
+      "reason": "付费墙，无 arXiv 预印本"
+    },
+    {
+      "short": "Behrens 2018",
+      "title": "What Is a Cognitive Map? Organizing Knowledge for Flexible Behavior",
+      "doi": "10.1016/j.neuron.2018.10.002",
+      "venue": "Neuron 2018",
+      "citations": 1242,
+      "reason": "付费墙，无 arXiv 预印本"
+    },
+    {
+      "short": "Kumaran 2016",
+      "title": "What Learning Systems do Intelligent Agents Need? Complementary Learning Systems Theory Updated",
+      "doi": "10.1016/j.tics.2016.05.004",
+      "venue": "Trends in Cognitive Sciences 2016",
+      "citations": 1008,
+      "reason": "付费墙，无 arXiv 预印本"
+    },
+    {
+      "short": "Schapiro 2013",
+      "title": "Neural representations of events arise from temporal community structure",
+      "doi": "10.1038/nn.3331",
+      "venue": "Nature Neuroscience 2013",
+      "citations": 589,
+      "reason": "付费墙，无 arXiv 预印本"
+    }
+  ]
+}

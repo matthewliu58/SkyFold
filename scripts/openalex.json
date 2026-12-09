@@ -1,0 +1,415 @@
+{
+ "2307.06945": {
+  "title": "In-context Autoencoder for Context Compression in a Large Language Model",
+  "year": 2024,
+  "cited_by_count": 453,
+  "venue": "International Conference on Learning Representations",
+  "doi": "https://doi.org/10.48550/arxiv.2307.06945"
+ },
+ "2310.05736": {
+  "title": "LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models",
+  "year": 2023,
+  "cited_by_count": 1139,
+  "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "doi": "https://doi.org/10.18653/v1/2023.emnlp-main.825"
+ },
+ "2403.12968": {
+  "title": "LLMLingua-2: Data Distillation for Efficient and Faithful Task-Agnostic Prompt Compression",
+  "year": 2024,
+  "cited_by_count": 190,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2403.12968"
+ },
+ "2310.08560": {
+  "title": "MemGPT: Towards LLMs as Operating Systems",
+  "year": 2023,
+  "cited_by_count": 3020,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2310.08560"
+ },
+ "2504.19413": {
+  "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+  "year": 2025,
+  "cited_by_count": 1459,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2504.19413"
+ },
+ "2310.07240": {
+  "title": "CacheGen: KV Cache Compression and Streaming for Fast Large Language Model Serving",
+  "year": 2024,
+  "cited_by_count": 484,
+  "venue": "ACM SIGCOMM Conference (SIGCOMM)",
+  "doi": "https://doi.org/10.1145/3651890.3672274"
+ },
+ "2608.24358": {
+  "title": "The Handoff Tax: Continuing Non-Native Trajectories in LLM Agents",
+  "year": 2026,
+  "cited_by_count": 11,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2608.24358"
+ },
+ "2603.03111": {
+  "title": "Evaluating Performance Drift from Model Switching in Multi-Turn LLM Systems",
+  "year": 2026,
+  "cited_by_count": 9,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2603.03111"
+ },
+ "2512.01420": {
+  "title": "PromptBridge: Cross-Model Prompt Transfer for Large Language Models",
+  "year": 2025,
+  "cited_by_count": 20,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2512.01420"
+ },
+ "2505.06120": {
+  "title": "LLMs Get Lost In Multi-Turn Conversation",
+  "year": 2026,
+  "cited_by_count": 726,
+  "venue": "International Conference on Learning Representations",
+  "doi": "https://doi.org/10.48550/arxiv.2505.06120"
+ },
+ "2605.06353": {
+  "title": "SEQUOR: A Multi-Turn Benchmark for Realistic Constraint Following",
+  "year": 2026,
+  "cited_by_count": 11,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2605.06353"
+ },
+ "2610.01415": {
+  "title": "Beyond Memory: Harnessing Long-Horizon Agents with Explicit Belief States",
+  "year": 2026,
+  "cited_by_count": 3,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2610.01415"
+ },
+ "2510.12264": {
+  "title": "Reducing Belief Deviation in Reinforcement Learning for Active Reasoning",
+  "year": 2026,
+  "cited_by_count": 5,
+  "venue": "International Conference on Learning Representations",
+  "doi": "https://doi.org/10.48550/arxiv.2510.12264"
+ },
+ "2603.12109": {
+  "title": "On Information Self-Locking in Reinforcement Learning for Active Reasoning of LLM agents",
+  "year": 2026,
+  "cited_by_count": 10,
+  "venue": "International Conference on Machine Learning",
+  "doi": "https://doi.org/10.48550/arxiv.2603.12109"
+ },
+ "2609.00455": {
+  "title": "Towards a Belief-Based World Model for LLM Agents",
+  "year": 2026,
+  "cited_by_count": 2,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2609.00455"
+ },
+ "2512.24461": {
+  "title": "Align While Search: Belief-Guided Exploratory Inference for World-Grounded Embodied Agents",
+  "year": 2025,
+  "cited_by_count": 1,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2512.24461"
+ },
+ "2605.13050": {
+  "title": "Context Training with Active Information Seeking",
+  "year": 2026,
+  "cited_by_count": 1,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2605.13050"
+ },
+ "2510.03215": {
+  "title": "Cache-to-Cache: Direct Semantic Communication Between Large Language Models",
+  "year": 2026,
+  "cited_by_count": 122,
+  "venue": "International Conference on Learning Representations",
+  "doi": "https://doi.org/10.48550/arxiv.2510.03215"
+ },
+ "2607.28979": {
+  "title": "KV Cache Translation across Heterogeneous Large Language Models",
+  "year": 2026,
+  "cited_by_count": 7,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2607.28979"
+ },
+ "2608.30963": {
+  "title": "A Universal Context-Reuse Layer for Cross-Model KV Sharing",
+  "year": 2026,
+  "cited_by_count": 6,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2608.30963"
+ },
+ "2608.03893": {
+  "title": "Cross-Model KV Cache Transfer in LLM Families: A Closed-Form Linear Mapping for Prefill Reuse",
+  "year": 2026,
+  "cited_by_count": 29,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2608.03893"
+ },
+ "2611.13176": {
+  "title": "SHADOWPREFILL: Keeping Your Next Model Warm for Per-Step Model Routing in Agentic LLM Serving",
+  "year": 2026,
+  "cited_by_count": 0,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2611.13176"
+ },
+ "2610.32871": {
+  "title": "J-Comm: Jacobian-Guided Latent Communication between LLM Agents",
+  "year": 2026,
+  "cited_by_count": 1,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2610.32871"
+ },
+ "2610.11358": {
+  "title": "RaReCache: Bridging the Gap in Cross-Model KV Cache Reuse via Rank disagreement-based Selective Recomputation",
+  "year": 2026,
+  "cited_by_count": 4,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2610.11358"
+ },
+ "2306.14048": {
+  "title": "H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models",
+  "year": 2023,
+  "cited_by_count": 2128,
+  "venue": "neural information processing systems",
+  "doi": "https://doi.org/10.52202/075280-1506"
+ },
+ "2404.14469": {
+  "title": "SnapKV: LLM Knows What You are Looking for Before Generation",
+  "year": 2024,
+  "cited_by_count": 1422,
+  "venue": "neural information processing systems",
+  "doi": "https://doi.org/10.52202/079017-0722"
+ },
+ "2309.17453": {
+  "title": "Efficient Streaming Language Models with Attention Sinks",
+  "year": 2024,
+  "cited_by_count": 3139,
+  "venue": "International Conference on Learning Representations",
+  "doi": "https://doi.org/10.48550/arxiv.2309.17453"
+ },
+ "2406.02069": {
+  "title": "PyramidKV: Dynamic KV Cache Compression based on Pyramidal Information Funneling",
+  "year": 2024,
+  "cited_by_count": 679,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2406.02069"
+ },
+ "2406.10774": {
+  "title": "Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference",
+  "year": 2024,
+  "cited_by_count": 725,
+  "venue": "International Conference on Machine Learning",
+  "doi": "https://doi.org/10.48550/arxiv.2406.10774"
+ },
+ "2505.23416": {
+  "title": "KVzip: Query-Agnostic KV Cache Compression with Context Reconstruction",
+  "year": 2025,
+  "cited_by_count": 72,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2505.23416"
+ },
+ "2310.04408": {
+  "title": "RECOMP: Improving Retrieval-Augmented LMs with Compression and Selective Augmentation",
+  "year": 2024,
+  "cited_by_count": 441,
+  "venue": "International Conference on Learning Representations",
+  "doi": "https://doi.org/10.48550/arxiv.2310.04408"
+ },
+ "2304.08467": {
+  "title": "Learning to Compress Prompts with Gist Tokens",
+  "year": 2023,
+  "cited_by_count": 621,
+  "venue": "neural information processing systems",
+  "doi": "https://doi.org/10.52202/075280-0848"
+ },
+ "2305.14788": {
+  "title": "Adapting Language Models to Compress Contexts",
+  "year": 2023,
+  "cited_by_count": 551,
+  "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "doi": "https://doi.org/10.18653/v1/2023.emnlp-main.232"
+ },
+ "2310.06201": {
+  "title": "Compressing Context to Enhance Inference Efficiency of Large Language Models",
+  "year": 2023,
+  "cited_by_count": 584,
+  "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "doi": "https://doi.org/10.18653/v1/2023.emnlp-main.391"
+ },
+ "2406.18665": {
+  "title": "RouteLLM: Learning to Route LLMs with Preference Data",
+  "year": 2025,
+  "cited_by_count": 956,
+  "venue": "International Conference on Learning Representations",
+  "doi": "https://doi.org/10.48550/arxiv.2406.18665"
+ },
+ "2305.05176": {
+  "title": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
+  "year": 2024,
+  "cited_by_count": 1680,
+  "venue": "Transactions on machine learning research",
+  "doi": "https://doi.org/10.48550/arxiv.2305.05176"
+ },
+ "2404.14618": {
+  "title": "Hybrid LLM: Cost-Efficient and Quality-Aware Query Routing",
+  "year": 2024,
+  "cited_by_count": 719,
+  "venue": "International Conference on Learning Representations",
+  "doi": "https://doi.org/10.48550/arxiv.2404.14618"
+ },
+ "2403.12031": {
+  "title": "RouterBench: A Benchmark for Multi-LLM Routing System",
+  "year": 2024,
+  "cited_by_count": 448,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2403.12031"
+ },
+ "2406.04692": {
+  "title": "Mixture-of-Agents Enhances Large Language Model Capabilities",
+  "year": 2025,
+  "cited_by_count": 755,
+  "venue": "International Conference on Learning Representations",
+  "doi": "https://doi.org/10.48550/arxiv.2406.04692"
+ },
+ "2304.03442": {
+  "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+  "year": 2023,
+  "cited_by_count": 8985,
+  "venue": "ACM Symposium on User Interface Software and Technology (UIST)",
+  "doi": "https://doi.org/10.1145/3586183.3606763"
+ },
+ "2303.11366": {
+  "title": "Reflexion: language agents with verbal reinforcement learning",
+  "year": 2023,
+  "cited_by_count": 10653,
+  "venue": "neural information processing systems",
+  "doi": "https://doi.org/10.52202/075280-0377"
+ },
+ "2405.14831": {
+  "title": "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models",
+  "year": 2024,
+  "cited_by_count": 1280,
+  "venue": "neural information processing systems",
+  "doi": "https://doi.org/10.52202/079017-1902"
+ },
+ "2410.10813": {
+  "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+  "year": 2025,
+  "cited_by_count": 1145,
+  "venue": "International Conference on Learning Representations",
+  "doi": "https://doi.org/10.48550/arxiv.2410.10813"
+ },
+ "2308.10144": {
+  "title": "ExpeL: LLM Agents Are Experiential Learners",
+  "year": 2024,
+  "cited_by_count": 1676,
+  "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "doi": "https://doi.org/10.1609/aaai.v38i17.29936"
+ },
+ "2305.16291": {
+  "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+  "year": 2024,
+  "cited_by_count": 4536,
+  "venue": "Transactions on machine learning research",
+  "doi": "https://doi.org/10.48550/arxiv.2305.16291"
+ },
+ "2510.04618": {
+  "title": "Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models",
+  "year": 2026,
+  "cited_by_count": 737,
+  "venue": "International Conference on Learning Representations",
+  "doi": "https://doi.org/10.48550/arxiv.2510.04618"
+ },
+ "2508.04664": {
+  "title": "Sculptor: Empowering LLMs with Cognitive Agency via Active Context Management",
+  "year": 2026,
+  "cited_by_count": 36,
+  "venue": "International Conference on Learning Representations",
+  "doi": "https://doi.org/10.48550/arxiv.2508.04664"
+ },
+ "2508.13171": {
+  "title": "Cognitive Workspace: Active Memory Management for LLMs -- An Empirical Study of Functional Infinite Context",
+  "year": 2025,
+  "cited_by_count": 5,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2508.13171"
+ },
+ "2002.12636": {
+  "title": "Reinforcement Learning through Active Inference",
+  "year": 2020,
+  "cited_by_count": 147,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2002.12636"
+ },
+ "2001.07203": {
+  "title": "Active inference on discrete state-spaces: A synthesis",
+  "year": 2020,
+  "cited_by_count": 391,
+  "venue": "Journal of Mathematical Psychology",
+  "doi": "https://doi.org/10.1016/j.jmp.2020.102447"
+ },
+ "2006.04176": {
+  "title": "Deep active inference agents using Monte-Carlo methods",
+  "year": 2020,
+  "cited_by_count": 151,
+  "venue": "neural information processing systems",
+  "doi": "https://doi.org/10.48550/arxiv.2006.04176"
+ },
+ "2004.08128": {
+  "title": "Whence the Expected Free Energy?",
+  "year": 2021,
+  "cited_by_count": 143,
+  "venue": "Neural Computation",
+  "doi": "https://doi.org/10.1162/neco_a_01354"
+ },
+ "2201.03904": {
+  "title": "pymdp: A Python library for active inference in discrete state spaces",
+  "year": 2022,
+  "cited_by_count": 125,
+  "venue": "The Journal of Open Source Software",
+  "doi": "https://doi.org/10.21105/joss.04098"
+ },
+ "2407.20292": {
+  "title": "From pixels to planning: scale-free active inference",
+  "year": 2025,
+  "cited_by_count": 53,
+  "venue": "Frontiers in Network Physiology",
+  "doi": "https://doi.org/10.3389/fnetp.2025.1521963"
+ },
+ "2510.03346": {
+  "title": "KVComm: Enabling Efficient LLM Communication through Selective KV Sharing",
+  "year": 2026,
+  "cited_by_count": 34,
+  "venue": "International Conference on Learning Representations",
+  "doi": "https://doi.org/10.48550/arxiv.2510.03346"
+ },
+ "2411.02820": {
+  "title": "DroidSpeak: KV Cache Sharing for Cross-LLM Communication and Multi-LLM Serving",
+  "year": 2024,
+  "cited_by_count": 63,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2411.02820"
+ },
+ "2610.14688": {
+  "title": "Accelerating Cross-Model LLM Inference via Attention Map Reuse",
+  "year": 2026,
+  "cited_by_count": 1,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2610.14688"
+ },
+ "2609.25053": {
+  "title": "LatentPort: Beyond KV Cache - Cross-Model Transfer of Recurrent Memory in Hybrid Language Models: A 4B-to-9B Hybrid-State Handoff Without Target Prefix Replay",
+  "year": 2026,
+  "cited_by_count": 3,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2609.25053"
+ },
+ "2609.27085": {
+  "title": "Crossflow: Prefill-Decode Elasticity for Agentic LLM Serving",
+  "year": 2026,
+  "cited_by_count": 2,
+  "venue": "arXiv",
+  "doi": "https://doi.org/10.48550/arxiv.2609.27085"
+ }
+}
