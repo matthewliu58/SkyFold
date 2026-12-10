@@ -70,6 +70,8 @@ Evaluation
 │   ├── 12-agent-memory-frontier/        # 十二、Agent 记忆与主动上下文管理（9 篇）
 │   ├── 13-active-inference-foundations/ # 十三、Active Inference 理论奠基（6 篇）
 │   └── 14-graph-memory-theory/          # 十四、结构化长期记忆·图与认知地图（12 篇）
+├── resources/
+│   └── finops/                          # FinOps 一手资料（框架海报 / FOCUS 规范 / Komiser 文档，393 文件）
 └── scripts/
     ├── download_papers.sh               # 一键重新下载全部 PDF（带重试与校验）
     ├── extract_abstract.py              # 快速导出每篇论文的标题区与摘要
@@ -77,6 +79,7 @@ Evaluation
     ├── fetch_graph_memory.py            # 第 14 组：arXiv 核验 + 下载
     ├── fetch_graph_memory_theory.py     # 第 14 组：OpenAlex 核验期刊论文
     ├── fetch_graph_memory_pmc.py        # 第 14 组：PMC/EuropePMC 开放全文尝试
+    ├── fetch_finops.py                  # resources/finops/：框架海报 + FOCUS 规范 + Komiser 文档
     ├── graph_memory_ledger.json         # 第 14 组抓取台账（含 DOI-only 条目）
     └── openalex.json                    # 已抓取的 59 条引用量快照
 ```
